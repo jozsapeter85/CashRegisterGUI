@@ -136,7 +136,7 @@
             // 
             btnpay.Location = new Point(215, 291);
             btnpay.Name = "btnpay";
-            btnpay.Size = new Size(75, 23);
+            btnpay.Size = new Size(75, 65);
             btnpay.TabIndex = 3;
             btnpay.Text = "fizetés";
             btnpay.UseVisualStyleBackColor = true;
