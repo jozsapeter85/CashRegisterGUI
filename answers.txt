@@ -1,0 +1,27 @@
+1a. h
+1b. i
+1c. i
+1d. h
+1e. h
+1f. i
+1g. i
+1h. h
+2a. c
+2b. a
+2c. f
+2d. e
+2e. b
+2f. d
+3.1. b
+3.2. b
+3.3. c
+3.4. a
+3.5. b
+3.6. c
+4.1. Click
+4.2. 
+4.3. out
+4.4. Add
+5a. a listába 10 fog kerülni és a megjelenő szöveg pedig "Elemek: 2" lesz
+5b. az igen gombra nyomáskor az alkalmazás bezárul 
+5c. lblB háttérszíne sárga lesz
