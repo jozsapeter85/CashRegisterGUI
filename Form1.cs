@@ -19,13 +19,7 @@ namespace CashRegisterGUI
         {
             if (lsxitems.Items.Count == 0) 
             {
-                MessageBox.Show(
-                   icon: MessageBoxIcon.Error,
-                   caption: "hiba",
-                   text: "nincs mit kifizetni!",
-                   buttons: MessageBoxButtons.OK
-                   );
-                return;
+                btnpay.Text = "nincs mit fizetni";
             }
             if (!isconvertible)
             {
